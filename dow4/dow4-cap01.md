@@ -215,27 +215,38 @@ infraestructura y cierta organización.
 
 Aunque viendo algunas de sus construcciones, 
 lo de la organización pueda resultar un concepto bastante generoso.
+
+
 **!**
 
 Dawn of War IV favorece que desarrollemos una fuerza numerosa
 y que extendamos nuestra presencia por el mapa mediante unidades y estructuras relativamente económicas.
+
+
 **!**
 
 Además,
 parte de nuestra infantería
 puede participar en la construcción de esa infraestructura.
+
 **!**
 
 Y esto tiene una implicación bastante interesante.
+
+
 **!**
 
 Nuestro ejército no tiene por qué limitarse a salir de una base,
 conquistar una posición y volver a casa.
+
+
 **!**
 
 Podemos utilizar esa presencia militar para extender nuestra propia infraestructura,
 establecer nuevas posiciones
 y acercar nuestra capacidad de producción a los lugares donde estamos combatiendo.
+
+
 **!**
 
 La horda no solo conquista territorio.
@@ -244,11 +255,15 @@ La horda se extiende por él.
 
 Y cuanto más espacio conseguimos ocupar,
 más oportunidades tenemos de ampliar nuestra presencia militar.
+
+
 **!**
 
 Evidentemente, 
 
 esto también tiene sus problemas.
+
+
 **!**
 
 Porque cuando tienes un montón de unidades repartidas por medio mapa
@@ -259,6 +274,8 @@ descubres que la superioridad numérica tampoco soluciona todos tus problemas.
 
 Pero hay otro detalle 
 que me parece todavía más interesante.
+
+
 **!**
 
 La veteranía.
@@ -266,34 +283,48 @@ La veteranía.
 Porque Dawn of War IV no solo recompensa que tengamos muchos orkos.
 
 También recompensa que algunos de esos orkos sobrevivan a nuestras maravillosas decisiones estratégicas.
+
+
 **!**
 
 Las unidades que acumulan experiencia pueden desarrollar nuevas capacidades.
 
 Y esto genera una pequeña tensión dentro del propio diseño de la facción.
+
+
 **!**
 
 Por un lado, queremos combatir porque nos interesa seguir desarrollando nuestro ejército.
 
 Por otro,
 queremos conservar determinadas unidades porque su experiencia tiene valor.
+
+
 **!**
 
 Así que, 
 aunque la tentación sea seleccionar todo el ejército, 
 hacer clic sobre el enemigo y dejar que Gorko 
 y Morko decidan el resultado, en ocasiones vamos a tener que pensar un poquito más.
+
+
 **!**
 
 Y eso tampoco contradice necesariamente el lore de Warhammer.
+
+
 **!**
 
 Los orkos pueden ser brutales,
 pero también son capaces de ser bastante astutos cuando la situación lo requiere.
+
+
 **!**
 
 De hecho, 
 tienen hasta dos dioses para cubrir ambas posibilidades.
+
+
 **!**
 
 ---
