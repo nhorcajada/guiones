@@ -477,19 +477,45 @@ Convierte ese conflicto en algo que tenemos que resolver jugando.
 
 ## B06 — ¿Estamos pensando demasiado?
 
-Llegados a este punto, también podríamos plantearnos una pregunta.
+Llegados a este punto, 
 
-¿No estaremos dándole demasiadas vueltas a un juego en el que controlamos a unos señores verdes que quieren pegarse con todo el mundo?
+también podríamos plantearnos una pregunta.
 
-Porque, seamos sinceros, casi cualquier juego de estrategia recompensa que consigamos más recursos, construyamos un ejército más grande y destrocemos al enemigo.
+**!**
 
-Y tampoco es que Dawn of War IV haya inventado el concepto de una facción basada en la superioridad numérica.
+¿No estaremos dándole demasiadas vueltas a un juego 
 
-Así que no tendría mucho sentido atribuir automáticamente todas estas mecánicas al lore de los orkos.
+en el que controlamos a unos señores verdes que quieren pegarse con todo el mundo?
+
+**!**
+
+Porque,
+
+seamos sinceros,
+
+casi cualquier juego de estrategia recompensa que consigamos más recursos, 
+
+construyamos un ejército más grande y destrocemos al enemigo.
+
+**!**
+
+Y tampoco es que Dawn of War IV
+
+haya inventado el concepto de una facción basada en la superioridad numérica.
+
+**!**
+
+Así que no tendría mucho sentido atribuir automáticamente 
+
+todas estas mecánicas al lore de los orkos.
+
+**!**
 
 Lo interesante no está necesariamente en cada una de ellas por separado.
 
 Está en cómo se relacionan.
+
+**!**
 
 Tenemos un sistema de progresión vinculado al combate.
 
@@ -499,6 +525,8 @@ Un sistema de veteranía que nos obliga a valorar nuestra experiencia militar.
 
 Y una campaña que utiliza objetivos estratégicos para representar disputas internas por el liderazgo.
 
+**!**
+
 Por separado, son mecánicas que podríamos encontrar en otros juegos.
 
 Pero juntas construyen una experiencia que encaja con la manera en que los orkos entienden el mundo.
@@ -506,6 +534,8 @@ Pero juntas construyen una experiencia que encaja con la manera en que los orkos
 Aunque, evidentemente, nosotros seguimos siendo jugadores de estrategia.
 
 Seguimos teniendo que gestionar recursos, valorar riesgos y tomar decisiones racionales.
+
+**!**
 
 No estamos obligados a interpretar a un orko.
 
