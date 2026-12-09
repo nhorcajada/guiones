@@ -333,63 +333,141 @@ tienen hasta dos dioses para cubrir ambas posibilidades.
 
 Hasta ahora hemos hablado de cómo la guerra permite que los orkos crezcan, consigan recursos y extiendan su presencia.
 
-Pero hay un pequeño problema que aparece cuando reúnes a miles de individuos cuya principal forma de resolver las diferencias de opinión consiste en pegarle al otro.
+**!**
+
+Pero hay un pequeño problema que aparece cuando reúnes a miles de individuos
+
+cuya principal forma de resolver las diferencias de opinión consiste en pegarle al otro.
+
+**!**
 
 ¿Quién demonios manda aquí?
 
 Y esto es algo que Dawn of War IV incorpora directamente a la narrativa de su campaña.
 
+**!**
+
 Por un lado, tenemos a Gorgutz, un viejo conocido de la saga.
 
 Por otro, tenemos a Guzcutta, un jefe vinculado a los Beast Snaggas.
+
+**!**
 
 Dos jefes orkos.
 
 Dos formas de entender el liderazgo.
 
-Y, evidentemente, ninguno parece especialmente interesado en cederle el puesto al otro por motivos de convivencia y bienestar colectivo.
+**!**
 
-Porque la autoridad dentro de la sociedad orka tiene unas características bastante particulares.
+Y por supuesto ninguno parece especialmente interesado
+
+en cederle el puesto al otro por motivos de convivencia 
+y bienestar colectivo.
+
+**!**
+
+Porque la autoridad dentro de la sociedad orka
+
+tiene unas características bastante particulares.
+
+**!**
 
 No basta con decir que eres el jefe.
 
 Tienes que demostrarlo.
 
-Y demostrar que eres el jefe implica, entre otras cosas, convencer al resto de que eres más fuerte, más peligroso o más capaz de conseguir buenas peleas que el otro individuo que también pretende serlo.
+**!**
 
-Vamos, un proceso de selección de personal un tanto agresivo.
+Y demostrar que eres el jefe implica,
 
-Lo interesante de Dawn of War IV es que esta rivalidad no se queda exclusivamente en los diálogos de la campaña.
+entre otras cosas, 
+
+convencer al resto de que eres más fuerte,
+más peligroso
+
+o más capaz de conseguir buenas peleas
+
+que el otro individuo que también pretende serlo.
+
+**!**
+
+Vamos, 
+
+un proceso de selección de personal un tanto agresivo.
+
+**!**
+
+Lo interesante de Dawn of War IV 
+
+es que esta rivalidad no se queda exclusivamente en los diálogos de la campaña.
+
+**!**
 
 También puede convertirse en el objetivo de una misión.
 
 Tenemos, por ejemplo, la competición por conseguir botín frente al jefe rival.
 
+**!**
+
 Ahora bien, vamos a olvidarnos durante un momento de que estamos jugando con orkos.
+
+**!**
 
 ¿Qué nos está pidiendo el juego?
 
 Conseguir más recursos que nuestro adversario.
 
+**!**
+
 Una mecánica que hemos visto en multitud de juegos de estrategia.
 
-Pero cuando volvemos a introducir el contexto narrativo, esa misma mecánica adquiere otro significado.
+**!**
+
+Pero cuando volvemos a introducir el contexto narrativo,
+
+esa misma mecánica adquiere otro significado.
+
+**!**
 
 Aquí el botín no es simplemente otro recurso que acumular.
 
 Estamos demostrando nuestra superioridad frente a otro jefe.
 
-Y eso cambia la interpretación de lo que estamos haciendo.
+**!**
+
+ eso cambia la interpretación de lo que estamos haciendo.
 
 La economía se convierte en una herramienta política.
 
-Sí, acabo de utilizar la palabra política para hablar de dos orkos que compiten por un montón de chatarra.
+**!**
 
-Pero, en esencia, estamos hablando de una disputa por el poder y por la legitimidad para dirigir al resto.
+Sí, 
 
-Y lo que me gusta de este ejemplo es que el juego no necesita detenerse para explicarnos durante diez minutos cómo funciona la organización social de los orkos.
+acabo de utilizar la palabra política
 
-Nos coloca dentro de esa disputa y nos pide que participemos en ella utilizando las propias herramientas de un juego de estrategia.
+para hablar de dos orkos que compiten por un montón de chatarra.
+
+**!**
+
+Pero, en esencia, 
+
+estamos hablando de una disputa por el poder 
+
+y por la legitimidad para dirigir al resto.
+
+**!**
+
+Y lo que me gusta de este ejemplo es que el juego
+
+no necesita detenerse para explicarnos durante diez minutos cómo funciona la organización social de los orkos.
+
+**!**
+
+Nos coloca dentro de esa disputa
+
+y nos pide que participemos en ella utilizando las propias herramientas de un juego de estrategia.
+
+**!**
 
 La narrativa no se limita a contarnos que existe un conflicto.
 
