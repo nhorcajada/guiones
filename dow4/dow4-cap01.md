@@ -547,7 +547,11 @@ Que pensar como un jugador de estrategia y comportarse como un jefe orko no tien
 
 ## B07 — La guerra como forma de vida
 
-Creo que una de las cosas más interesantes de Dawn of War IV es que permite analizar sus facciones desde algo más que sus unidades, sus estadísticas o sus posibilidades competitivas.
+Creo que una de las cosas más interesantes de Dawn of War IV es que permite analizar sus facciones desde algo más que sus unidades,
+
+sus estadísticas o sus posibilidades competitivas.
+
+**!**
 
 En el caso de los orkos, sus sistemas nos permiten experimentar una parte de su cultura.
 
@@ -559,17 +563,37 @@ Como herramienta para decidir quién manda.
 
 Y, en definitiva, como forma de vida.
 
-Porque, mientras nosotros estamos pensando en cómo ganar la partida, probablemente nuestros orkos estén disfrutando bastante más del proceso que del resultado.
+**!**
+
+Porque,
+
+mientras nosotros estamos pensando en cómo ganar la partida,
+
+probablemente nuestros orkos estén disfrutando bastante más del proceso que del resultado.
+
+**!**
 
 Pero los orkos son solo una de las muchas civilizaciones que habitan el universo de Warhammer 40.000.
 
 Y no todas entienden la guerra de la misma manera.
 
-¿Qué ocurre cuando trasladamos al juego una civilización cuya relación con el conocimiento, la tecnología, la supervivencia o la propia existencia es completamente diferente?
+**!**
+
+¿Qué ocurre cuando trasladamos al juego una civilización cuya relación con el conocimiento, 
+
+la tecnología, la supervivencia o la propia existencia es completamente diferente?
+
+**!**
 
 ¿Cómo cambia nuestra forma de jugar?
 
-Y, sobre todo, ¿qué nos cuentan esas mecánicas sobre la civilización que estamos controlando?
+**!**
+
+Y, sobre todo,
+
+¿qué nos cuentan esas mecánicas sobre la civilización que estamos controlando?
+
+**!**
 
 Eso es lo que quiero explorar en este nuevo arco de Videojuegos bajo la lupa.
 
