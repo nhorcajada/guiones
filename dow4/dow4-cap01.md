@@ -66,7 +66,12 @@ Vamos a empezar por algo bastante básico en los juegos de estrategia.
 
 La economía.
 
-Normalmente, cuando empezamos una partida, queremos conseguir recursos, desarrollar nuestra base, desbloquear unidades más potentes y, una vez que tenemos suficiente confianza en nuestras posibilidades, salir a repartir amor por el mapa.
+Normalmente, cuando empezamos una partida,
+queremos conseguir recursos, 
+desarrollar nuestra base, 
+desbloquear unidades más potentes Y,
+una vez que tenemos suficiente confianza en nuestras posibilidades,
+salir a repartir amor por el mapa.
 
 Con mayor o menor éxito, todo sea dicho.
 
@@ -74,11 +79,18 @@ Pero los orkos tienen un pequeño añadido a esta fórmula.
 
 El Waaagh!
 
-Y aunque pueda parecer simplemente el grito de guerra de un colectivo con serios problemas de gestión de la ira, el Waaagh! representa algo mucho más importante dentro de su cultura.
+Y aunque pueda parecer simplemente el grito de guerra de un colectivo 
+con serios problemas de gestión de la ira,
+el Waaagh!
+representa algo mucho más importante dentro de su cultura.
 
 Es la movilización colectiva de los orkos alrededor de una gran empresa militar.
 
-Básicamente, alguien encuentra una buena pelea, otros orkos se enteran de que hay una buena pelea y, cuando te quieres dar cuenta, tienes una invasión planetaria.
+Básicamente, 
+alguien encuentra una buena pelea, 
+otros orkos se enteran de que hay una buena pelea y,
+cuando te quieres dar cuenta,
+tienes una invasión planetaria.
 
 Pues bien, Dawn of War IV lleva este concepto a sus propios sistemas de progresión.
 
@@ -94,7 +106,10 @@ Pero en este caso, hacer la guerra también contribuye a nuestro desarrollo mili
 
 Tenemos un sistema que se retroalimenta.
 
-Combatimos, ampliamos nuestras posibilidades militares, conseguimos un ejército más potente y, por tanto, tenemos nuevas oportunidades para seguir combatiendo.
+Combatimos, 
+ampliamos nuestras posibilidades militares,
+conseguimos un ejército más potente y,
+por tanto, tenemos nuevas oportunidades para seguir combatiendo.
 
 ¿Y qué hacemos con ese ejército más potente?
 
@@ -102,19 +117,28 @@ Pues evidentemente no vamos a organizar un festival de música.
 
 Vamos a buscar otra pelea.
 
-Esto no significa que tengamos que atacar absolutamente todo lo que se mueve. Seguimos necesitando recursos y cierta capacidad para distinguir una oportunidad estratégica de un suicidio colectivo.
+Esto no significa que tengamos que atacar absolutamente todo lo que se mueve.
+Seguimos necesitando recursos 
+y cierta capacidad para distinguir una oportunidad estratégica de un suicidio colectivo.
 
 Pero fijaos en cómo cambia el incentivo.
 
-Combatir ya no es únicamente algo que hacemos para eliminar al enemigo o cumplir un objetivo. También puede formar parte del propio proceso de desarrollo de nuestra facción.
+Combatir ya no es únicamente algo que hacemos para eliminar al enemigo
+o cumplir un objetivo. 
+También puede formar parte del propio proceso de desarrollo de nuestra facción.
 
-Y eso, desde el punto de vista del lore, tiene muchísimo sentido.
+Y eso,
+desde el punto de vista del lore,
+tiene muchísimo sentido.
 
 El juego no necesita recordarnos constantemente que a los orkos les encanta la guerra.
 
-Nos está dando razones para que a nosotros también nos interese buscarla.
+Nos está dando razones 
+para que a nosotros también nos interese buscarla.
 
-Y esa diferencia, aunque pueda parecer pequeña, es precisamente lo que permite que una mecánica transmita parte de la identidad de una facción.
+Y esa diferencia,
+aunque pueda parecer pequeña,
+es precisamente lo que permite que una mecánica transmita parte de la identidad de una facción.
 
 ---
 
