@@ -66,7 +66,7 @@ Vamos a empezar por algo bastante básico en los juegos de estrategia.
 
 La economía.
 
-
+**!**
 
 Normalmente, cuando empezamos una partida,
 
@@ -82,6 +82,7 @@ salir a repartir amor por el mapa.
 
 Con mayor o menor éxito, todo sea dicho.
 
+**!**
 
 
 Pero los orkos tienen un pequeño añadido a esta fórmula.
@@ -98,6 +99,7 @@ representa algo mucho más importante dentro de su cultura.
 
 Es la movilización colectiva de los orkos alrededor de una gran empresa militar.
 
+**!**
 
 Básicamente, 
 
@@ -108,6 +110,7 @@ otros orkos se enteran de que hay una buena pelea y,
 cuando te quieres dar cuenta,
 
 tienes una invasión planetaria.
+**!**
 
 
 
@@ -117,6 +120,7 @@ La actividad militar contribuye al crecimiento del Waaagh!,
 
 que nos permite acceder a nuevas posibilidades para nuestro ejército.
 
+**!**
 
 
 También podemos favorecer ese desarrollo mediante la construcción de estandartes.
@@ -127,6 +131,7 @@ Porque normalmente desarrollamos nuestra economía para poder hacer la guerra.
 
 Pero en este caso, hacer la guerra también contribuye a nuestro desarrollo militar.
 
+**!**
 
 
 Tenemos un sistema que se retroalimenta.
@@ -139,15 +144,15 @@ conseguimos un ejército más potente y,
 
 por tanto, tenemos nuevas oportunidades para seguir combatiendo.
 
+**!**
 
 ¿Y qué hacemos con ese ejército más potente?
-
-
 
 Pues evidentemente no vamos a organizar un festival de música.
 
 Vamos a buscar otra pelea.
 
+**!**
 
 
 Esto no significa que tengamos que atacar absolutamente todo lo que se mueve.
@@ -155,6 +160,8 @@ Esto no significa que tengamos que atacar absolutamente todo lo que se mueve.
 Seguimos necesitando recursos 
 
 y cierta capacidad para distinguir una oportunidad estratégica de un suicidio colectivo.
+
+**!**
 
 
 Pero fijaos en cómo cambia el incentivo.
@@ -165,6 +172,8 @@ o cumplir un objetivo.
 
 También puede formar parte del propio proceso de desarrollo de nuestra facción.
 
+**!**
+
 
 
 Y eso,
@@ -173,6 +182,7 @@ desde el punto de vista del lore,
 
 tiene muchísimo sentido.
 
+**!**
 
 
 El juego no necesita recordarnos constantemente que a los orkos les encanta la guerra.
@@ -181,6 +191,7 @@ Nos está dando razones
 
 para que a nosotros también nos interese buscarla.
 
+**!**
 
 
 Y esa diferencia,
