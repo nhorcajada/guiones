@@ -42,7 +42,9 @@ Sus mundos forja se convirtieron en enormes centros industriales dedicados a fab
 
 Pero también tienen otra misión: recuperar aquello que la humanidad ha olvidado.
 
-De ahí la importancia de los STC, sistemas y diseños tecnológicos procedentes de aquella civilización perdida, cuyo descubrimiento puede tener un valor incalculable.
+De ahí la importancia de los STC, los Standard Template Constructs. Sistemas que permitían acceder a conocimientos y diseños tecnológicos necesarios para fabricar todo tipo de maquinaria.
+
+Recuperar uno de esos sistemas, o incluso parte de sus diseños, puede tener un valor incalculable.
 
 El conocimiento, por tanto, no es simplemente una forma de mejorar las máquinas existentes. Es aquello que permite comprenderlas, conservarlas y fabricar otras nuevas.
 
@@ -64,17 +66,17 @@ Nosotros veríamos máquinas, conductos, paneles de control y probablemente alg�
 
 Un tecnosacerdote, mediante sus capacidades tecnológicas, podría acceder además a información sobre el funcionamiento de esas máquinas, recibir datos procedentes de otros sistemas y compartirlos con otros miembros del Mechanicus.
 
-Es como si sobre la realidad física existiera una capa adicional de información.
+Para visualizarlo, imaginemos una capa adicional de información sobre la realidad física.
 
 Los componentes de una instalación no serían únicamente objetos independientes. También formarían parte de un entorno en el que podemos intercambiar información.
 
-Eso es parte de lo que representa la Noosfera dentro del universo de Warhammer.
+Eso nos ayuda a comprender qué representa la Noosfera dentro del universo de Warhammer.
 
-Dawn of War IV adapta ese concepto y lo relaciona con el desarrollo de nuestra infraestructura.
+Dawn of War IV adapta ese concepto y lo transforma en una red que relaciona estructuras, armamento estático y unidades.
 
-Lo interesante no es que el juego reproduzca literalmente esa capa de información sobre el campo de batalla. Estamos hablando de una adaptación a las reglas de un juego de estrategia.
+A medida que incorporamos edificios a esa red, contribuimos a incrementar su nivel.
 
-Lo que hace es convertir la organización colectiva de la infraestructura en una consideración estratégica para el jugador.
+Lo interesante es que el juego convierte una tecnología de intercambio de información en una consideración estratégica para el jugador.
 
 Al construir nuestra base, no solo debemos valorar aquello que hace cada edificio de manera individual, sino también cómo contribuye al desarrollo del conjunto.
 
@@ -92,23 +94,25 @@ Los ejércitos necesitan armas, vehículos y munición. Las flotas necesitan ins
 
 Su importancia no procede únicamente de disponer de máquinas extraordinarias, sino de poseer los medios necesarios para fabricarlas.
 
-En Dawn of War IV encontramos parte de esa identidad industrial en la relación entre el desarrollo de la Noosfera y el acceso a nuevas capacidades tecnológicas.
+En Dawn of War IV encontramos parte de esa identidad industrial en la progresión de la Noosfera.
 
-A medida que desarrollamos nuestra infraestructura, ampliamos las posibilidades de desarrollo de la facción.
+Su nivel permite acceder a determinadas investigaciones, mejoras y unidades.
 
-Por supuesto, seguimos necesitando recursos, instalaciones especializadas y tomar decisiones sobre las unidades que queremos producir. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
+Eso significa que, para desarrollar ciertas capacidades, disponer de recursos y contar con la instalación correspondiente puede no ser suficiente. También necesitamos haber desarrollado nuestra red hasta el nivel requerido.
 
-Pero la mecánica de facción conecta la organización de nuestra infraestructura con nuestra progresión tecnológica.
+Y ahí encontramos la diferencia con lo que veíamos antes.
 
-Podemos utilizar las capacidades que desarrollamos para aumentar nuestro potencial militar. Y ese poder militar puede ayudarnos a proteger nuestras instalaciones o expandir nuestra posición.
+La organización de nuestra infraestructura no solo determina cómo construimos una base. También participa en aquello que podemos llegar a producir.
+
+Por supuesto, seguimos necesitando recursos, instalaciones especializadas y tomar decisiones sobre las unidades que queremos fabricar. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
+
+Pero podemos utilizar las capacidades que desarrollamos para aumentar nuestro potencial militar. Y ese poder militar puede ayudarnos a proteger nuestras instalaciones o expandir nuestra posición.
 
 Industria, tecnología y guerra pasan a formar parte de un mismo proceso.
 
 Un proceso que, en términos generales, también encontramos en otros juegos de estrategia.
 
-Lo particular del Mechanicus es cómo el desarrollo de su infraestructura participa en esa progresión mediante una mecánica relacionada con su propia identidad.
-
-Antes hablábamos de organizar información y tecnología. Ahora estamos viendo cómo ese desarrollo puede convertirse en capacidad militar.
+Lo particular del Mechanicus es cómo la Noosfera vincula ese desarrollo con una característica de su identidad dentro del universo de Warhammer.
 
 El videojuego no necesita explicarnos constantemente que estamos jugando con una potencia industrial. Puede expresarlo mediante las decisiones que tomamos para desarrollar nuestro ejército.
 
@@ -128,7 +132,7 @@ Y probablemente tardaría un poco más en rellenar el parte de mantenimiento.
 
 Dentro de la cultura del Adeptus Mechanicus, la técnica y la religión pueden formar parte de una misma actividad.
 
-Veneran al Dios Máquina y consideran que el conocimiento forma parte de una realidad sagrada. El Omnissiah, identificado por la ortodoxia imperial con el Emperador, ocupa un lugar fundamental dentro de sus creencias.
+Veneran al Dios Máquina y consideran sagrado el conocimiento. El Omnissiah, al que la ortodoxia imperial identifica con el Emperador, ocupa un lugar fundamental dentro de sus creencias.
 
 También atribuyen a las máquinas aquello que denominan espíritus máquina.
 
@@ -156,7 +160,7 @@ Pero un miembro del Adeptus Mechanicus puede enfrentarse también a una cuestió
 
 La búsqueda de tecnología ancestral forma parte de su misión religiosa, pero eso no significa que cualquier descubrimiento sea necesariamente bien recibido.
 
-La creación de determinadas inteligencias artificiales está asociada a prohibiciones profundamente arraigadas dentro de su cultura. Y el estudio de tecnologías alienígenas puede generar conflictos entre quienes defienden interpretaciones más ortodoxas y quienes están dispuestos a explorar los límites de lo permitido.
+Existen conocimientos considerados prohibidos, y a lo largo de la historia del Mechanicus esas restricciones han provocado conflictos entre quienes defienden interpretaciones más ortodoxas y quienes están dispuestos a explorar los límites de lo permitido.
 
 Eso no significa que el Mechanicus sea incapaz de innovar.
 
@@ -176,7 +180,7 @@ Y eso nos permite observar dos formas diferentes de representar la identidad de 
 
 Mediante la Noosfera, Dawn of War IV relaciona el desarrollo de nuestra infraestructura con la obtención de nuevas capacidades.
 
-Mediante la premisa de su campaña, introduce la búsqueda de conocimiento que puede entrar en conflicto con sus propias doctrinas.
+Mediante la premisa de su campaña, introduce la búsqueda de conocimiento prohibido.
 
 Una cosa es representar lo que el Mechanicus puede conseguir gracias al conocimiento. Otra es representar las tensiones que acompañan su búsqueda.
 
@@ -206,7 +210,7 @@ Y esa es una diferencia importante cuando analizamos cómo se adapta un universo
 
 Una mecánica puede permitirnos experimentar determinadas características de una facción, mientras que su narrativa puede ayudarnos a comprender otras.
 
-Dawn of War IV parece encontrar en la Noosfera una forma interesante de expresar cómo el Mechanicus organiza y aplica el conocimiento.
+Dawn of War IV encuentra en la Noosfera una forma interesante de expresar cómo el Mechanicus organiza y aplica el conocimiento.
 
 Y en la expedición de Kronus encontramos una razón para preguntarnos por sus límites.
 
