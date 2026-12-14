@@ -32,9 +32,21 @@ Para entender cómo hemos acabado con ingenieros que llevan un incensario en lug
 
 Porque, aunque viendo el estado del Imperio pueda parecer mentira, la humanidad tuvo épocas mejores.
 
+Sí, hubo una época en la que ser humano no implicaba tener una vida horrible.
+
 Durante la llamada Edad Oscura de la Tecnología, la humanidad alcanzó un desarrollo tecnológico extraordinario. Colonizó numerosos mundos y desarrolló máquinas que muchos habitantes del Imperio actual difícilmente podrían comprender.
 
-Pero aquella civilización terminó fragmentándose. Conflictos, catástrofes y mundos que quedaron aislados provocaron la pérdida de una enorme cantidad de conocimiento.
+Pero, como suele ocurrir en Warhammer, las cosas no podían salir demasiado bien durante mucho tiempo.
+
+La humanidad había desarrollado inteligencias artificiales capaces de realizar todo tipo de tareas. Entre ellas estaban los conocidos como Hombres de Hierro, unas máquinas inteligentes que terminarían rebelándose contra sus creadores y provocando una guerra devastadora.
+
+Y por si eso no fuera suficiente, la aparición de psíquicos, las amenazas demoníacas y las tormentas de la disformidad terminaron de complicar la situación.
+
+Estas tormentas dificultaron enormemente los viajes interestelares, dejando innumerables mundos aislados y privándolos del acceso a recursos y conocimientos procedentes de otros planetas.
+
+Comenzaba la llamada Edad de los Conflictos, un periodo de guerras, aislamiento y decadencia tecnológica que se prolongaría durante milenios.
+
+Civilizaciones enteras desaparecieron y otras sobrevivieron utilizando tecnologías que, con el paso de las generaciones, dejaron de comprender plenamente.
 
 Y aquí está lo curioso. Puedes perder el conocimiento necesario para fabricar una máquina sin perder la propia máquina.
 
