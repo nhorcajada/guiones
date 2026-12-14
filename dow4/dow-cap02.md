@@ -4,19 +4,25 @@ En Dawn of War IV, el Adeptus Mechanicus emprende una expedición hacia una tumb
 
 Y, conociendo el historial de Warhammer 40.000, ¿qué podría salir mal?
 
-O, siendo más honestos, la pregunta sería: ¿qué salió mal?
+O, siendo más honestos, ¿qué salió mal?
 
 Estamos hablando de una organización capaz de fabricar naves interestelares, construir máquinas de guerra extraordinarias y sustituir prácticamente cualquier parte del cuerpo humano por componentes mecánicos.
 
-Pero que, al mismo tiempo, para realizar reparaciones y tareas de mantenimiento, recurre a salmos e incienso.
+Pero que, al mismo tiempo, cuando tiene que reparar una máquina, puede recurrir a salmos e incienso.
 
-Sobre todo porque veneran la tecnología. Dedican su existencia a recuperar conocimientos perdidos y, sin embargo, algunos descubrimientos pueden considerarse una herejía. Para ser exactos, veneran al Dios Máquina e identifican al Omnissiah con el Emperador, que a su vez insistía en que no era un dios. Como ves, la coherencia doctrinal no es su punto fuerte.
+Y todo esto tiene una explicación. Para el Mechanicus, la tecnología no es simplemente una herramienta. Es algo sagrado.
 
-Vamos, que tienen una relación con la tecnología ligeramente complicada.
+Veneran al Dios Máquina e identifican al Omnissiah con el Emperador. El mismo Emperador que insistía en que no era un dios.
+
+Como ves, la coherencia doctrinal no es su punto fuerte.
 
 Pero ¿cómo llegaron a semejante situación? Y, sobre todo, ¿cómo te llevas todo esto a un juego de estrategia?
 
-Dawn of War IV utiliza una mecánica llamada Noosfera. Sí, una serie de nodos conectados… Vamos, un Internet de andar por Marte, que conecta el desarrollo de nuestra base con el acceso a nuevas tecnologías. Y la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
+Dawn of War IV utiliza una mecánica llamada Noosfera. Una red de nodos conectados… Vamos, un Internet de andar por Marte.
+
+A través de ella, el juego relaciona el desarrollo de nuestra base con el acceso a nuevas tecnologías.
+
+Pero la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
 
 Hoy vamos a descubrir si Dawn of War IV consigue que pensemos como el Adeptus Mechanicus o simplemente nos permite jugar con sus máquinas.
 
