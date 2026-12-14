@@ -3,19 +3,20 @@
 En Dawn of War IV, el Adeptus Mechanicus emprende una expedición hacia una tumba necrona en Kronus en busca de conocimiento prohibido.
 
 Y, conociendo el historial de Warhammer 40.000, ¿qué podría salir mal?
-O siendo mas honestos la pregunta seria que salio mal...
+
+O, siendo más honestos, la pregunta sería: ¿qué salió mal?
 
 Estamos hablando de una organización capaz de fabricar naves interestelares, construir máquinas de guerra extraordinarias y sustituir prácticamente cualquier parte del cuerpo humano por componentes mecánicos.
-Pero que al mismo tiempo paara hacer una reparacion y el mantenimiento recurren a salmos e incienso
-(monjes del mechanicuc cantando)
 
-Sobre todo pro que veneran la tecnología. Dedican su existencia a recuperar conocimientos perdidosY, sin embargo, algunos descubrimientos pueden considerarse una herejía. Para ser exactos adoraban al dios maquina al Omnissiah que seria el emperador y este a su vez insistia que no era un dios...como vereis la coherencia doctrinal no es su punto fuerte 
+Pero que, al mismo tiempo, para realizar reparaciones y tareas de mantenimiento, recurre a salmos e incienso.
+
+Sobre todo porque veneran la tecnología. Dedican su existencia a recuperar conocimientos perdidos y, sin embargo, algunos descubrimientos pueden considerarse una herejía. Para ser exactos, veneran al Dios Máquina e identifican al Omnissiah con el Emperador, que a su vez insistía en que no era un dios. Como ves, la coherencia doctrinal no es su punto fuerte.
 
 Vamos, que tienen una relación con la tecnología ligeramente complicada.
 
-Pero ¿cómo llegaron a semejante situacion? Y, sobre todo, ¿cómo te llevas todo  esto a un juego de estrategia?
+Pero ¿cómo llegaron a semejante situación? Y, sobre todo, ¿cómo te llevas todo esto a un juego de estrategia?
 
-Dawn of War IV utiliza una mecánica llamada Noosfera, si una serie nodos conectados..vamos un internet de  andar por marte, que conecta el desarrollo de nuestra base con el acceso a nuevas tecnologías. Y la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
+Dawn of War IV utiliza una mecánica llamada Noosfera. Sí, una serie de nodos conectados… Vamos, un Internet de andar por Marte, que conecta el desarrollo de nuestra base con el acceso a nuevas tecnologías. Y la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
 
 Hoy vamos a descubrir si Dawn of War IV consigue que pensemos como el Adeptus Mechanicus o simplemente nos permite jugar con sus máquinas.
 
@@ -29,9 +30,9 @@ Pero aquella civilización terminó fragmentándose. Entre conflictos, catástro
 
 Y perder una tecnología no significa necesariamente que desaparezcan todas las máquinas que la utilizaban.
 
-Imaginad que dentro de diez mil años alguien encuentra vuestro ordenador. Consigue encenderlo y hasta aprende a utilizarlo.
+Imagina que dentro de diez mil años alguien encuentra tu ordenador. Consigue encenderlo y hasta aprende a utilizarlo.
 
-Ahora pedidle que fabrique un procesador.
+Ahora pídele que fabrique un procesador.
 
 Bueno, seguramente tampoco nosotros sabríamos hacerlo. Y eso que todavía tenemos Internet.
 
@@ -47,7 +48,7 @@ Pero también tienen otra misión: recuperar aquello que la humanidad ha olvidad
 
 Por eso son tan importantes los STC, los Standard Template Constructs. Eran sistemas que permitían acceder a conocimientos y diseños necesarios para fabricar todo tipo de maquinaria. Recuperar uno de esos sistemas, o incluso parte de sus diseños, puede tener un valor incalculable.
 
-Imaginad encontrar el manual de fabricación de una máquina que lleváis siglos intentando comprender. De repente, ese objeto deja de ser algo que únicamente podéis conservar y pasa a ser algo que quizá podéis volver a fabricar.
+Imagina encontrar el manual de fabricación de una máquina que llevas siglos intentando comprender. De repente, ese objeto deja de ser algo que únicamente puedes conservar y pasa a ser algo que quizá puedes volver a fabricar.
 
 Ahí está la importancia del conocimiento para el Mechanicus. Y Dawn of War IV intenta trasladar parte de esa idea a algo que hacemos constantemente en un RTS: construir nuestra base.
 
@@ -59,11 +60,11 @@ Con el Adeptus Mechanicus también importa cómo contribuye cada edificio al des
 
 Aquí entra en juego la Noosfera.
 
-Antes de verla en el juego, imaginad que entramos en una fábrica. Nosotros vemos máquinas, conductos, paneles de control y algún cartel advirtiéndonos de que no toquemos absolutamente nada.
+Antes de verla en el juego, imagina que entramos en una fábrica. Nosotros vemos máquinas, conductos, paneles de control y algún cartel advirtiéndonos de que no toquemos absolutamente nada.
 
 Un tecnosacerdote podría acceder, gracias a sus capacidades tecnológicas, a información sobre esas máquinas, recibir datos de otros sistemas y compartirlos con otros miembros del Mechanicus.
 
-Imaginad consultar el estado de una máquina sin tener que abrir tres aplicaciones, recordar una contraseña y esperar a que el administrador de sistemas os conceda permisos.
+Imagina consultar el estado de una máquina sin tener que abrir tres aplicaciones, recordar una contraseña y esperar a que el administrador de sistemas te conceda permisos.
 
 Empiezo a entender por qué consideran sagrada la tecnología.
 
@@ -91,7 +92,7 @@ Y aquí es donde la Noosfera empieza a resultar especialmente interesante.
 
 Su nivel permite acceder a determinadas investigaciones, mejoras y unidades.
 
-Imaginad que tenemos recursos de sobra, contamos con la instalación correspondiente y tenemos unas ganas tremendas de construir algo que haga explotar al enemigo.
+Imagina que tenemos recursos de sobra, contamos con la instalación correspondiente y tenemos unas ganas tremendas de construir algo que haga explotar al enemigo.
 
 Pero nos falta alcanzar el nivel de Noosfera requerido.
 
@@ -101,7 +102,7 @@ No basta con levantar una fábrica y olvidarnos de todo lo demás. Para acceder 
 
 Eso no significa que la Noosfera fabrique unidades por arte de magia. Seguimos necesitando recursos, instalaciones especializadas y decidir qué queremos producir. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
 
-Pero fijaos en cómo encajan las piezas: desarrollamos nuestra infraestructura, accedemos a nuevas tecnologías y aprovechamos esas capacidades para construir un ejército más potente. Con ese ejército podemos proteger nuestras instalaciones o expandir nuestra posición.
+Pero fíjate en cómo encajan las piezas: desarrollamos nuestra infraestructura, accedemos a nuevas tecnologías y aprovechamos esas capacidades para construir un ejército más potente. Con ese ejército podemos proteger nuestras instalaciones o expandir nuestra posición.
 
 Este ciclo no es exclusivo del Mechanicus. Lo encontramos, de una forma u otra, en muchos juegos de estrategia.
 
@@ -115,9 +116,9 @@ Estos son los tipos que, cuando una máquina empieza a dar problemas, pueden pon
 
 ## R05 — Reparar una máquina también es un acto religioso
 
-Imaginad que vuestra impresora ha dejado de funcionar y llamáis al servicio técnico.
+Imagina que tu impresora ha dejado de funcionar y llamas al servicio técnico.
 
-Esperáis que llegue un ingeniero con sus herramientas.
+Esperas que llegue un ingeniero con sus herramientas.
 
 Y aparecen cuatro tecnosacerdotes, un incensario, un libro de cánticos y alguien tocando un órgano.
 
@@ -157,9 +158,9 @@ Existen conocimientos considerados prohibidos. Y a lo largo de la historia del M
 
 Eso no significa que sean incapaces de innovar. Significa que no siempre basta con preguntarse si una tecnología es útil.
 
-Imaginad encontrar una máquina alienígena capaz de hacer cosas que ni siquiera comprendéis.
+Imagina encontrar una máquina alienígena capaz de hacer cosas que ni siquiera comprendes.
 
-Sabéis que estudiarla puede ser problemático, pero también sabéis lo que podría aportar semejante descubrimiento.
+Sabes que estudiarla puede ser problemático, pero también sabes lo que podría aportar semejante descubrimiento.
 
 Es la versión científica del clásico «no deberíamos tocar esto, pero vamos a tocarlo igualmente».
 
@@ -173,7 +174,7 @@ Los Necrones poseen capacidades tecnológicas extraordinarias. Para alguien dedi
 
 Y ahí está la contradicción con la que comenzábamos. El Mechanicus necesita recuperar conocimiento para conservar su poder, pero tiene doctrinas que condicionan qué conocimientos considera aceptables.
 
-Ahora comparad eso con lo que hacemos cuando jugamos.
+Ahora compara eso con lo que hacemos cuando jugamos.
 
 La Noosfera nos obliga a prestar atención a nuestra infraestructura para acceder a determinadas capacidades. Nos permite experimentar cómo organizar y aplicar el conocimiento puede traducirse en poder militar.
 
@@ -211,8 +212,8 @@ Aunque la próxima vez que mi impresora deje de funcionar, igual pruebo con un p
 
 ## R08 — Cierre
 
-¿Os gustaría que Dawn of War IV también nos hiciese lidiar con los límites religiosos del conocimiento al jugar con el Mechanicus? ¿O preferís que esos conflictos se desarrollen mediante la historia?
+¿Te gustaría que Dawn of War IV también nos hiciese lidiar con los límites religiosos del conocimiento al jugar con el Mechanicus? ¿O prefieres que esos conflictos se desarrollen mediante la historia?
 
-Os leo en los comentarios.
+Te leo en los comentarios.
 
 Nos vemos en el próximo episodio de Videojuegos bajo la lupa.
