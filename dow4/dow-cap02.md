@@ -28,35 +28,63 @@ Hoy vamos a descubrir si Dawn of War IV consigue que pensemos como el Adeptus Me
 
 ## R02 — Una civilización que olvidó su propia tecnología
 
-Para entender por qué estos señores están tan obsesionados con recuperar tecnología, tenemos que remontarnos a una época en la que la humanidad era muy diferente de la que conocemos en Warhammer 40.000.
+Para entender cómo hemos acabado con ingenieros que llevan un incensario en lugar de una caja de herramientas —o, mejor dicho, además de la caja de herramientas—, tenemos que remontarnos varios miles de años.
+
+Porque, aunque viendo el estado del Imperio pueda parecer mentira, la humanidad tuvo épocas mejores.
 
 Durante la llamada Edad Oscura de la Tecnología, la humanidad alcanzó un desarrollo tecnológico extraordinario. Colonizó numerosos mundos y desarrolló máquinas que muchos habitantes del Imperio actual difícilmente podrían comprender.
 
-Pero aquella civilización terminó fragmentándose. Entre conflictos, catástrofes y mundos que quedaron aislados, se perdió una enorme cantidad de conocimiento.
+Pero aquella civilización terminó fragmentándose. Conflictos, catástrofes y mundos que quedaron aislados provocaron la pérdida de una enorme cantidad de conocimiento.
 
-Y perder una tecnología no significa necesariamente que desaparezcan todas las máquinas que la utilizaban.
+Y aquí está lo curioso. Puedes perder el conocimiento necesario para fabricar una máquina sin perder la propia máquina.
 
-Imagina que dentro de diez mil años alguien encuentra tu ordenador. Consigue encenderlo y hasta aprende a utilizarlo.
+Imagina que dentro de diez mil años alguien encuentra tu ordenador. Consigue encenderlo y, con el tiempo, hasta aprende a utilizarlo.
 
 Ahora pídele que fabrique un procesador.
 
-Bueno, seguramente tampoco nosotros sabríamos hacerlo. Y eso que todavía tenemos Internet.
+Es más, intenta fabricarlo tú.
 
-Una cosa es saber utilizar una máquina y otra muy distinta saber construirla desde cero. Para eso necesitas diseños, materiales, herramientas y toda una cadena de conocimientos que quizá ya nadie recuerda.
+Efectivamente, tampoco sabes por dónde empezar. Y eso que todavía tienes Internet.
 
-En Marte surgió una civilización que desarrolló una relación muy particular con ese legado tecnológico. Conservarlo acabó convirtiéndose en una cuestión religiosa.
+Y ahí está el problema. Una cosa es saber utilizar una máquina y otra muy distinta saber construirla desde cero. Necesitas diseños, materiales, herramientas y toda una cadena de conocimientos que quizá ya nadie recuerda.
 
-El Mechanicum de Marte se incorporaría al proyecto imperial del Emperador, conservando su propia identidad y sus creencias. De aquella organización procede el actual Adeptus Mechanicus.
+En Marte, conservar y recuperar ese legado tecnológico acabó convirtiéndose en una cuestión religiosa.
 
-Sus mundos forja son enormes centros industriales dedicados a fabricar armas, vehículos y maquinaria indispensable para el Imperio.
+De allí surgió el Mechanicum, una civilización gobernada por tecnosacerdotes que, durante milenios, desarrollaron sus propias creencias, estructuras de poder y capacidades industriales.
 
-Pero también tienen otra misión: recuperar aquello que la humanidad ha olvidado.
+Cuando el Emperador consiguió unificar Terra y se dispuso a reconquistar la galaxia, se encontró con un pequeño problema: necesitaba armas, naves y maquinaria para llevar a cabo semejante empresa.
 
-Por eso son tan importantes los STC, los Standard Template Constructs. Eran sistemas que permitían acceder a conocimientos y diseños necesarios para fabricar todo tipo de maquinaria. Recuperar uno de esos sistemas, o incluso parte de sus diseños, puede tener un valor incalculable.
+Y los señores de Marte tenían precisamente lo que necesitaba.
 
-Imagina encontrar el manual de fabricación de una máquina que llevas siglos intentando comprender. De repente, ese objeto deja de ser algo que únicamente puedes conservar y pasa a ser algo que quizá puedes volver a fabricar.
+En lugar de someterlos por la fuerza, estableció una alianza con ellos mediante el Tratado de Olimpo.
 
-Ahí está la importancia del conocimiento para el Mechanicus. Y Dawn of War IV intenta trasladar parte de esa idea a algo que hacemos constantemente en un RTS: construir nuestra base.
+El Mechanicum proporcionaría al Emperador los medios tecnológicos e industriales necesarios para la Gran Cruzada y, a cambio, conservaría buena parte de su autonomía y sus creencias religiosas.
+
+Sí, el mismo Emperador que pretendía erradicar las supersticiones religiosas acababa de aliarse con una civilización que veneraba las máquinas.
+
+Pero aquella alianza también tenía sus problemas.
+
+Durante la Herejía de Horus, la guerra civil que dividió al Imperio, el propio Mechanicum se fracturó entre quienes permanecieron leales al Emperador y quienes apoyaron la rebelión de Horus.
+
+De la facción leal surgió el Adeptus Mechanicus que conocemos en Warhammer 40.000.
+
+Y diez mil años después, el Imperio sigue dependiendo enormemente de ellos. Sus mundos forja son gigantescos centros industriales que fabrican armas, vehículos y maquinaria indispensable para mantener sus interminables guerras.
+
+Pero fabricar lo que ya conocen es solo una parte de su trabajo. La otra consiste en recuperar aquello que la humanidad ha olvidado.
+
+Por eso están tan interesados en recuperar las PCE, las Plantillas de Construcción Estándar.
+
+Estos sistemas permitían acceder a los conocimientos y diseños necesarios para fabricar todo tipo de maquinaria.
+
+Imagina llevar siglos intentando comprender cómo funciona una máquina y encontrar, de repente, sus planos de fabricación.
+
+Acabas de recuperar la posibilidad de fabricar algo que hasta entonces apenas sabías mantener.
+
+Ahora empieza a tener un poco más de sentido esa obsesión por el conocimiento, ¿verdad?
+
+Pero poseer conocimiento no basta. También necesitas organizarlo, compartirlo y disponer de los medios necesarios para utilizarlo.
+
+Y aquí es donde Dawn of War IV empieza a trasladar la identidad del Mechanicus a nuestras decisiones como jugadores.
 
 ## R03 — La información que no podemos ver
 
