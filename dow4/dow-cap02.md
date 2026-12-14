@@ -3,16 +3,19 @@
 En Dawn of War IV, el Adeptus Mechanicus emprende una expedición hacia una tumba necrona en Kronus en busca de conocimiento prohibido.
 
 Y, conociendo el historial de Warhammer 40.000, ¿qué podría salir mal?
+O siendo mas honestos la pregunta seria que salio mal...
 
 Estamos hablando de una organización capaz de fabricar naves interestelares, construir máquinas de guerra extraordinarias y sustituir prácticamente cualquier parte del cuerpo humano por componentes mecánicos.
+Pero que al mismo tiempo paara hacer una reparacion y el mantenimiento recurren a salmos e incienso
+(monjes del mechanicuc cantando)
 
-Veneran la tecnología. Dedican su existencia a recuperar conocimientos perdidos. Y, sin embargo, algunos descubrimientos pueden considerarse una herejía.
+Sobre todo pro que veneran la tecnología. Dedican su existencia a recuperar conocimientos perdidosY, sin embargo, algunos descubrimientos pueden considerarse una herejía. Para ser exactos adoraban al dios maquina al Omnissiah que seria el emperador y este a su vez insistia que no era un dios...como vereis la coherencia doctrinal no es su punto fuerte 
 
 Vamos, que tienen una relación con la tecnología ligeramente complicada.
 
-Pero ¿cómo hemos llegado a semejante contradicción? Y, sobre todo, ¿cómo se lleva todo esto a un juego de estrategia?
+Pero ¿cómo llegaron a semejante situacion? Y, sobre todo, ¿cómo te llevas todo  esto a un juego de estrategia?
 
-Dawn of War IV utiliza una mecánica llamada Noosfera que conecta el desarrollo de nuestra base con el acceso a nuevas tecnologías. Y la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
+Dawn of War IV utiliza una mecánica llamada Noosfera, si una serie nodos conectados..vamos un internet de  andar por marte, que conecta el desarrollo de nuestra base con el acceso a nuevas tecnologías. Y la campaña nos plantea una pregunta bastante más incómoda: ¿hasta dónde estamos dispuestos a llegar para conseguir ese conocimiento?
 
 Hoy vamos a descubrir si Dawn of War IV consigue que pensemos como el Adeptus Mechanicus o simplemente nos permite jugar con sus máquinas.
 
