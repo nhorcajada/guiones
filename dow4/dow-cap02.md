@@ -56,15 +56,33 @@ Ahora pídele que fabrique un procesador.
 
 Es más, intenta fabricarlo tú.
 
-Efectivamente, tampoco sabes por dónde empezar. Y eso que todavía tienes Internet.
+Efectivamente, tampoco sabes por dónde empezar. Y eso que todavía tienes Internet y acceso a la inteligencia artificial.
+
+Aunque, visto lo que les pasó con la inteligencia artificial, tampoco creo que los tecnosacerdotes estén por la labor de utilizarla.
 
 Y ahí está el problema. Una cosa es saber utilizar una máquina y otra muy distinta saber construirla desde cero. Necesitas diseños, materiales, herramientas y toda una cadena de conocimientos que quizá ya nadie recuerda.
 
-En Marte, conservar y recuperar ese legado tecnológico acabó convirtiéndose en una cuestión religiosa.
+Marte tampoco escapó a las consecuencias de la Edad de los Conflictos. Las guerras y el deterioro de sus infraestructuras llegaron a comprometer las condiciones necesarias para sobrevivir en el planeta.
 
-De allí surgió el Mechanicum, una civilización gobernada por tecnosacerdotes que, durante milenios, desarrollaron sus propias creencias, estructuras de poder y capacidades industriales.
+En semejante situación, saber mantener un generador, reparar un sistema de soporte vital o conservar una instalación industrial podía marcar la diferencia entre vivir y morir.
 
-Cuando el Emperador consiguió unificar Terra y se dispuso a reconquistar la galaxia, se encontró con un pequeño problema: necesitaba armas, naves y maquinaria para llevar a cabo semejante empresa.
+Aquellos que conservaban los conocimientos necesarios para mantener estas máquinas fueron adquiriendo poder e influencia.
+
+Con el paso de los siglos, la conservación de la tecnología adquirió un carácter religioso y surgió el culto al Dios Máquina.
+
+De esta sociedad nació el Mechanicum, una civilización gobernada por tecnosacerdotes que desarrolló sus propias creencias, estructuras de poder y capacidades industriales.
+
+Mientras tanto, en Terra, las cosas no iban precisamente mejor.
+
+El planeta estaba dividido entre numerosos caudillos y señores de la guerra que luchaban por el control de sus territorios y de los restos de la tecnología del pasado.
+
+Fue entonces cuando el Emperador inició las llamadas Guerras de Unificación, una serie de campañas militares destinadas a someter a estos poderes y reunificar el planeta bajo su autoridad.
+
+Pero sus ambiciones iban mucho más allá de Terra. Su objetivo era reunir bajo un mismo Imperio a los mundos humanos que habían quedado dispersos y aislados durante la Edad de los Conflictos.
+
+Y para reconquistar una galaxia no basta con tener un ejército y muchas ganas de conquistar cosas.
+
+Necesitaba naves interestelares, armas, vehículos y, sobre todo, una capacidad industrial capaz de sostener una campaña militar de semejantes dimensiones.
 
 Y los señores de Marte tenían precisamente lo que necesitaba.
 
