@@ -28,6 +28,8 @@ Hoy vamos a descubrir si Dawn of War IV consigue que pensemos como el Adeptus Me
 
 ## R02 — Una civilización que olvidó su propia tecnología
 
+### R02-1 — La Edad Oscura de la Tecnología
+
 Para entender cómo hemos acabado con ingenieros que llevan un incensario en lugar de una caja de herramientas —o, mejor dicho, además de la caja de herramientas—, tenemos que remontarnos varios miles de años.
 
 Porque, aunque viendo el estado del Imperio pueda parecer mentira, la humanidad tuvo épocas mejores.
@@ -35,6 +37,8 @@ Porque, aunque viendo el estado del Imperio pueda parecer mentira, la humanidad 
 Sí, hubo una época en la que ser humano no implicaba tener una vida horrible.
 
 Durante la llamada Edad Oscura de la Tecnología, la humanidad alcanzó un desarrollo tecnológico extraordinario. Colonizó numerosos mundos y desarrolló máquinas que muchos habitantes del Imperio actual difícilmente podrían comprender.
+
+### R02-2 — El colapso de la civilización humana
 
 Pero, como suele ocurrir en Warhammer, las cosas no podían salir demasiado bien durante mucho tiempo.
 
@@ -47,6 +51,8 @@ Estas tormentas dificultaron enormemente los viajes interestelares, dejando innu
 Comenzaba la llamada Edad de los Conflictos, un periodo de guerras, aislamiento y decadencia tecnológica que se prolongaría durante milenios.
 
 Civilizaciones enteras desaparecieron y otras sobrevivieron utilizando tecnologías que, con el paso de las generaciones, dejaron de comprender plenamente.
+
+### R02-3 — Utilizar no es saber fabricar
 
 Y aquí está lo curioso. Puedes perder el conocimiento necesario para fabricar una máquina sin perder la propia máquina.
 
@@ -62,6 +68,8 @@ Aunque, visto lo que les pasó con la inteligencia artificial, tampoco creo que 
 
 Y ahí está el problema. Una cosa es saber utilizar una máquina y otra muy distinta saber construirla desde cero. Necesitas diseños, materiales, herramientas y toda una cadena de conocimientos que quizá ya nadie recuerda.
 
+### R02-4 — Supervivencia en Marte y origen del culto
+
 Marte tampoco escapó a las consecuencias de la Edad de los Conflictos. Las guerras y el deterioro de sus infraestructuras llegaron a comprometer las condiciones necesarias para sobrevivir en el planeta.
 
 En semejante situación, saber mantener un generador, reparar un sistema de soporte vital o conservar una instalación industrial podía marcar la diferencia entre vivir y morir.
@@ -71,6 +79,8 @@ Aquellos que conservaban los conocimientos necesarios para mantener estas máqui
 Con el paso de los siglos, la conservación de la tecnología adquirió un carácter religioso y surgió el culto al Dios Máquina.
 
 De esta sociedad nació el Mechanicum, una civilización gobernada por tecnosacerdotes que desarrolló sus propias creencias, estructuras de poder y capacidades industriales.
+
+### R02-5 — Las Guerras de Unificación
 
 Mientras tanto, en Terra, las cosas no iban precisamente mejor.
 
@@ -84,6 +94,8 @@ Y para reconquistar una galaxia no basta con tener un ejército y muchas ganas d
 
 Necesitaba naves interestelares, armas, vehículos y, sobre todo, una capacidad industrial capaz de sostener una campaña militar de semejantes dimensiones.
 
+### R02-6 — El Tratado de Olimpo
+
 Y los señores de Marte tenían precisamente lo que necesitaba.
 
 En lugar de someterlos por la fuerza, estableció una alianza con ellos mediante el Tratado de Olimpo.
@@ -92,6 +104,8 @@ El Mechanicum proporcionaría al Emperador los medios tecnológicos e industrial
 
 Sí, el mismo Emperador que pretendía erradicar las supersticiones religiosas acababa de aliarse con una civilización que veneraba las máquinas.
 
+### R02-7 — La Herejía de Horus y el Adeptus Mechanicus
+
 Pero aquella alianza también tenía sus problemas.
 
 Durante la Herejía de Horus, la guerra civil que dividió al Imperio, el propio Mechanicum se fracturó entre quienes permanecieron leales al Emperador y quienes apoyaron la rebelión de Horus.
@@ -99,6 +113,8 @@ Durante la Herejía de Horus, la guerra civil que dividió al Imperio, el propio
 De la facción leal surgió el Adeptus Mechanicus que conocemos en Warhammer 40.000.
 
 Y diez mil años después, el Imperio sigue dependiendo enormemente de ellos. Sus mundos forja son gigantescos centros industriales que fabrican armas, vehículos y maquinaria indispensable para mantener sus interminables guerras.
+
+### R02-8 — Las PCE y la recuperación del conocimiento
 
 Pero fabricar lo que ya conocen es solo una parte de su trabajo. La otra consiste en recuperar aquello que la humanidad ha olvidado.
 
@@ -118,6 +134,8 @@ Y aquí es donde Dawn of War IV empieza a trasladar la identidad del Mechanicus 
 
 ## R03 — La información que no podemos ver
 
+### R03-1 — La Noosfera en el lore
+
 Normalmente, cuando construimos una base en un juego de estrategia, pensamos en edificios individuales. El cuartel nos proporciona soldados, la fábrica produce vehículos y otras estructuras nos permiten acceder a mejoras.
 
 Con el Adeptus Mechanicus también importa cómo contribuye cada edificio al desarrollo de toda nuestra infraestructura.
@@ -134,6 +152,8 @@ Empiezo a entender por qué consideran sagrada la tecnología.
 
 Simplificando bastante, podemos imaginar la Noosfera como una capa de información compartida sobre el mundo físico. No es que todos los tecnosacerdotes vean necesariamente la misma interfaz flotante, pero esta imagen nos ayuda a entender el concepto.
 
+### R03-2 — La Noosfera en el juego
+
 ¿Y cómo lo lleva Dawn of War IV al terreno de juego?
 
 Lo convierte en una red que relaciona estructuras, armamento estático y unidades. A medida que incorporamos edificios a esa red, contribuimos a incrementar su nivel.
@@ -145,6 +165,8 @@ Es una diferencia interesante. El juego podría haberse limitado a darnos soldad
 Y organizar toda esa infraestructura no sirve de mucho si luego no podemos hacer nada con ella.
 
 ## R04 — Construir el sistema que fabrica nuestro ejército
+
+### R04-1 — Infraestructura y requisitos tecnológicos
 
 Pensemos en lo que necesita el Imperio para mantener sus guerras.
 
@@ -163,6 +185,8 @@ Pero nos falta alcanzar el nivel de Noosfera requerido.
 Incluso en el cuadragésimo primer milenio seguimos teniendo problemas con las dependencias.
 
 No basta con levantar una fábrica y olvidarnos de todo lo demás. Para acceder a ciertas tecnologías, también necesitamos desarrollar la red que sostiene nuestra base.
+
+### R04-2 — El ciclo industrial y su identidad jugable
 
 Eso no significa que la Noosfera fabrique unidades por arte de magia. Seguimos necesitando recursos, instalaciones especializadas y decidir qué queremos producir. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
 
@@ -208,6 +232,8 @@ Y si el conocimiento es algo sagrado, investigar una nueva tecnología puede ser
 
 ## R06 — El problema de saber demasiado
 
+### R06-1 — Los límites del conocimiento
+
 Cuando investigamos una tecnología en un juego de estrategia, solemos hacernos tres preguntas.
 
 ¿Qué me da? ¿Cuánto cuesta? ¿Y puedo conseguirlo antes de que el enemigo me destroce la base?
@@ -221,6 +247,8 @@ Recuperar tecnología ancestral forma parte de su misión religiosa, pero eso no
 Existen conocimientos considerados prohibidos. Y a lo largo de la historia del Mechanicus esas restricciones han provocado conflictos entre quienes defienden interpretaciones más ortodoxas y quienes están dispuestos a explorar los límites de lo permitido.
 
 Eso no significa que sean incapaces de innovar. Significa que no siempre basta con preguntarse si una tecnología es útil.
+
+### R06-2 — La expedición a Kronus
 
 Imagina encontrar una máquina alienígena capaz de hacer cosas que ni siquiera comprendes.
 
@@ -237,6 +265,8 @@ La presentación de la campaña del Adeptus Mechanicus nos sitúa en una expedic
 Los Necrones poseen capacidades tecnológicas extraordinarias. Para alguien dedicado a recuperar conocimiento, sus secretos representan una oportunidad difícil de ignorar. Pero también pueden entrar en conflicto con sus propias creencias.
 
 Y ahí está la contradicción con la que comenzábamos. El Mechanicus necesita recuperar conocimiento para conservar su poder, pero tiene doctrinas que condicionan qué conocimientos considera aceptables.
+
+### R06-3 — Mecánicas, doctrina y campaña
 
 Ahora compara eso con lo que hacemos cuando jugamos.
 
