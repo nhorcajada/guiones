@@ -134,35 +134,81 @@ Y aquí es donde Dawn of War IV empieza a trasladar la identidad del Mechanicus 
 
 ## R03 — La información que no podemos ver
 
-### R03-1 — La Noosfera en el lore
+### R03-1 — Un Internet de andar por Marte
 
-Normalmente, cuando construimos una base en un juego de estrategia, pensamos en edificios individuales. El cuartel nos proporciona soldados, la fábrica produce vehículos y otras estructuras nos permiten acceder a mejoras.
+Hasta ahora hemos hablado de lo importante que es el conocimiento para el Mechanicus.
 
-Con el Adeptus Mechanicus también importa cómo contribuye cada edificio al desarrollo de toda nuestra infraestructura.
+Pero claro, una cosa es disponer de toda esa información y otra muy distinta es gestionarla.
 
-Aquí entra en juego la Noosfera.
+Imagina la cantidad de información que pueden generar una nave interestelar o un mundo forja con millones de máquinas funcionando constantemente.
 
-Antes de verla en el juego, imagina que entramos en una fábrica. Nosotros vemos máquinas, conductos, paneles de control y algún cartel advirtiéndonos de que no toquemos absolutamente nada.
+¿Cómo organizas todo eso?
 
-Un tecnosacerdote podría acceder, gracias a sus capacidades tecnológicas, a información sobre esas máquinas, recibir datos de otros sistemas y compartirlos con otros miembros del Mechanicus.
+Pues aquí entra en juego la Noosfera, ese Internet de andar por Marte del que te hablaba al principio del vídeo.
 
-Imagina consultar el estado de una máquina sin tener que abrir tres aplicaciones, recordar una contraseña y esperar a que el administrador de sistemas te conceda permisos.
+Aunque quedarse con esa comparación sería simplificar demasiado las cosas.
 
-Empiezo a entender por qué consideran sagrada la tecnología.
+La Noosfera permite intercambiar información entre tecnosacerdotes y sistemas tecnológicos. Y lo realmente interesante es cómo acceden a ella.
 
-Simplificando bastante, podemos imaginar la Noosfera como una capa de información compartida sobre el mundo físico. No es que todos los tecnosacerdotes vean necesariamente la misma interfaz flotante, pero esta imagen nos ayuda a entender el concepto.
+Tú y yo necesitamos un ordenador, un teléfono o algún otro dispositivo para consultar información.
 
-### R03-2 — La Noosfera en el juego
+Estos señores llevan buena parte de esos dispositivos incorporados en su propio cuerpo.
 
-¿Y cómo lo lleva Dawn of War IV al terreno de juego?
+Claro que esto también tiene sus inconvenientes. Ya no puedes poner la excusa de que te has dejado el portátil en casa. Y como tengas un fallo de hardware, igual te toca pasar por quirófano.
 
-Lo convierte en una red que relaciona estructuras, armamento estático y unidades. A medida que incorporamos edificios a esa red, contribuimos a incrementar su nivel.
+### R03-2 — Cuando el ordenador eres tú
 
-Así que, cuando levantamos un edificio, no solo nos interesa lo que ese edificio puede hacer por sí mismo. También nos interesa cómo contribuye al desarrollo del conjunto.
+Imagina que entras en una fábrica.
 
-Es una diferencia interesante. El juego podría haberse limitado a darnos soldados con túnicas rojas y fábricas llenas de engranajes. En cambio, utiliza la Noosfera para trasladar parte de la manera en que el Mechanicus organiza su tecnología a nuestras decisiones estratégicas.
+Tienes maquinaria por todas partes, conductos, paneles de control y algún cartel diciéndote que no toques absolutamente nada.
 
-Y organizar toda esa infraestructura no sirve de mucho si luego no podemos hacer nada con ella.
+Ahora necesitas averiguar qué le pasa a una de esas máquinas.
+
+En nuestro caso, probablemente tendríamos que abrir varias aplicaciones, consultar registros y averiguar en qué sistema se encuentra la información que necesitamos.
+
+Un tecnosacerdote podría consultar parte de esos datos directamente mediante sus implantes.
+
+Después de llevar años trabajando en informática, reconozco que hay días en los que estaría dispuesto a sacrificar algún que otro componente orgánico con tal de no tener que pelearme con determinados sistemas.
+
+Y menos descabellada me parece la idea teniendo en cuenta proyectos como Neuralink, de Elon Musk, con los que se está explorando la posibilidad de comunicarnos con un ordenador directamente mediante señales cerebrales.
+
+Estamos bastante lejos de convertirnos en tecnosacerdotes, pero la idea ya no pertenece exclusivamente a la ciencia ficción.
+
+Eso sí, tampoco significa que un tecnosacerdote pueda entrar en cualquier sitio y controlar todas las máquinas que encuentre. El acceso a la información también tiene sus limitaciones.
+
+Pero quédate con esa imagen: un mundo físico sobre el que existe toda una red de información digital.
+
+### R03-3 — Una base que funciona como un sistema
+
+Y aquí es donde Dawn of War IV hace algo que, como informático, me resulta especialmente interesante.
+
+Cuando trabajas diseñando infraestructuras tecnológicas, a veces tienes la sensación de estar jugando con piezas de LEGO.
+
+Cada pieza tiene su función, pero lo realmente interesante es lo que puedes construir combinándolas.
+
+Eso sí, en informática no siempre encajan tan bien como las piezas de LEGO.
+
+Y algo parecido ocurre cuando construyes una base con el Adeptus Mechanicus.
+
+No se trata simplemente de levantar edificios. También tienes que pensar en cómo vas a conectarlos entre sí para desarrollar tu Noosfera.
+
+Cuantas más estructuras incorporas a la red, mayor es su nivel y más posibilidades tienes a tu disposición.
+
+Pero lo interesante es que esta red no se limita a tu base ni sirve únicamente para desbloquear tecnologías.
+
+También proporciona ventajas a tus unidades y puedes extenderla hacia otras zonas del mapa.
+
+Así que tienes que empezar a plantearte dónde construyes, hacia dónde quieres ampliar tu red y cómo vas a protegerla.
+
+Porque tu enemigo también puede aprovecharse de esas conexiones y atacar puntos importantes de tu infraestructura para debilitarla.
+
+Vamos, que hasta en Warhammer me toca preocuparme por los puntos críticos de una red.
+
+Y eso encaja bastante bien con la identidad del Mechanicus. Su poder no depende exclusivamente de las máquinas que posee, sino también de la infraestructura tecnológica que las sostiene.
+
+Pero ¿hasta qué punto desarrollar esa infraestructura condiciona tu capacidad para fabricar un ejército?
+
+Pues ahí es donde empieza lo interesante.
 
 ## R04 — Construir el sistema que fabrica nuestro ejército
 
@@ -176,7 +222,7 @@ El poder del Mechanicus no consiste únicamente en tener máquinas extraordinari
 
 Y aquí es donde la Noosfera empieza a resultar especialmente interesante.
 
-Su nivel permite acceder a determinadas investigaciones, mejoras y unidades.
+Su nivel permite acceder a determinadas investigaciones, mejoras y unidades. Además, desarrollar la Noosfera permite reducir el coste de producción de unidades.
 
 Imagina que tenemos recursos de sobra, contamos con la instalación correspondiente y tenemos unas ganas tremendas de construir algo que haga explotar al enemigo.
 
@@ -190,7 +236,7 @@ No basta con levantar una fábrica y olvidarnos de todo lo demás. Para acceder 
 
 Eso no significa que la Noosfera fabrique unidades por arte de magia. Seguimos necesitando recursos, instalaciones especializadas y decidir qué queremos producir. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
 
-Pero fíjate en cómo encajan las piezas: desarrollamos nuestra infraestructura, accedemos a nuevas tecnologías y aprovechamos esas capacidades para construir un ejército más potente. Con ese ejército podemos proteger nuestras instalaciones o expandir nuestra posición.
+Pero fíjate en cómo encajan las piezas: desarrollamos nuestra infraestructura, accedemos a nuevas tecnologías y podemos producir unidades con mayor eficiencia. Dentro del área de influencia de la Noosfera, nuestras tropas también reciben ventajas de combate. Con ese ejército podemos proteger la red y extenderla hacia nuevas posiciones.
 
 Este ciclo no es exclusivo del Mechanicus. Lo encontramos, de una forma u otra, en muchos juegos de estrategia.
 
@@ -288,7 +334,7 @@ Volvamos a la pregunta inicial. ¿Dawn of War IV consigue que pensemos como el A
 
 Hasta cierto punto, creo que sí.
 
-Cuando desarrollamos la base, ampliamos la Noosfera y accedemos a nuevas capacidades, estamos tomando decisiones que encajan con su papel como potencia tecnológica e industrial.
+Cuando desarrollamos la base, ampliamos la Noosfera, protegemos sus conexiones y aprovechamos sus ventajas económicas y militares, estamos tomando decisiones que encajan con su papel como potencia tecnológica e industrial.
 
 No solo vemos un ejército lleno de máquinas impresionantes. También tenemos que desarrollar la infraestructura que sostiene ese poder.
 
