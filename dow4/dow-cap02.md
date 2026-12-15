@@ -270,25 +270,25 @@ Estos son los tipos que, cuando una máquina empieza a dar problemas, pueden pon
 
 ### R05-1 — El servicio técnico del Mechanicus
 
-Imagina que tu impresora ha dejado de funcionar y llamas al servicio técnico.
+Imagina que tu ordenador empieza a fallar y llamas al servicio técnico.
 
 Esperas que llegue un ingeniero con sus herramientas.
 
 Y aparecen cuatro tecnosacerdotes, un incensario, un libro de cánticos y alguien tocando un órgano.
 
-Se ponen a cantar.
-
-La impresora expulsa una hoja.
+Se ponen a cantar. El ordenador vuelve a funcionar.
 
 ¡Milagro del Omnissiah!
 
-Y acto seguido vuelve a atascarse.
+Los tecnosacerdotes recogen sus cosas y se marchan.
 
-Aunque, teniendo en cuenta cómo funcionan algunas impresoras, tampoco descartaría probar con el incienso.
+Y en cuanto cierran la puerta, pantallazo azul.
+
+Aunque, teniendo en cuenta algunas de las cosas que he visto en informática, tampoco descartaría probar con el incienso.
 
 ### R05-2 — Una forma diferente de entender la tecnología
 
-Lo curioso es que, después de todo ese numerito, un tecnosacerdote podría perfectamente coger un destornillador, abrir la impresora, localizar la avería y sustituir el componente defectuoso.
+Lo curioso es que, después de todo ese numerito, un tecnosacerdote podría perfectamente coger un destornillador, abrir el ordenador, localizar la avería y sustituir el componente defectuoso.
 
 Vamos, lo que esperaríamos de cualquier servicio técnico.
 
@@ -438,25 +438,39 @@ Pero ¿hasta qué punto lo consigue?
 
 ## R07 — Pensar como el Adeptus Mechanicus
 
-Volvamos a la pregunta inicial. ¿Dawn of War IV consigue que pensemos como el Adeptus Mechanicus o simplemente nos permite jugar con sus máquinas?
+Volvamos a la pregunta del principio.
 
-Hasta cierto punto, creo que sí.
+¿Dawn of War IV consigue que pensemos como el Adeptus Mechanicus?
 
-Cuando desarrollamos la base, ampliamos la Noosfera, protegemos sus conexiones y aprovechamos sus ventajas económicas y militares, estamos tomando decisiones que encajan con su papel como potencia tecnológica e industrial.
+Pues creo que, en buena medida, sí.
 
-No solo vemos un ejército lleno de máquinas impresionantes. También tenemos que desarrollar la infraestructura que sostiene ese poder.
+Al final, cuando estás jugando con esta facción, acabas preocupándote por cosas que van más allá de fabricar tropas y mandarlas a combatir.
 
-Ahora bien, cuando aparece una nueva mejora, mi primera preocupación como jugador sigue siendo cuánto cuesta y qué ventaja me proporciona.
+Te encuentras pensando dónde colocar un edificio, cómo ampliar tu Noosfera o qué instalaciones necesitas proteger para que todo siga funcionando.
 
-No si estoy a punto de cometer una herejía.
+Y mientras estás haciendo todo eso, probablemente no te pares a pensar que estás haciendo algo que encaja bastante bien con la forma de actuar del Mechanicus.
 
-Y esa es precisamente la diferencia que me parece interesante. Las mecánicas nos permiten experimentar una parte de lo que significa dirigir al Mechanicus. La premisa de la expedición a Kronus nos invita a comprender otra: los conflictos que pueden surgir cuando el conocimiento tiene un significado religioso.
+Simplemente estás jugando.
 
-No es necesario que ambas cosas funcionen de la misma manera para que contribuyan a representar la facción.
+Y eso es precisamente lo que me gusta.
 
-El poder del Adeptus Mechanicus depende de lo que sabe hacer con la tecnología. Pero para entender realmente a estos personajes también importa preguntarse qué están dispuestos a hacer para conseguir ese conocimiento.
+Ahora bien, tampoco nos engañemos.
 
-Aunque la próxima vez que mi impresora deje de funcionar, igual pruebo con un poco de incienso.
+Cuando utilizo el Salmo de la Mortaja, mi intención es que no me maten a media escuadra.
+
+No estoy precisamente pensando en honrar al Dios Máquina.
+
+Pero entonces llega la campaña y me pone delante a Potentia y a Sek-Ix-23.
+
+Y de repente me encuentro decidiendo si quiero obedecer a mis superiores o meter las narices donde me han dicho que no las meta.
+
+Algo que, por cierto, en Warhammer no suele ser una buena idea.
+
+Entre unas cosas y otras, creo que el juego consigue transmitir bastante bien qué hace diferente al Adeptus Mechanicus.
+
+Y después de haber preparado este vídeo, empiezo a entender un poquito mejor a estos señores de las túnicas rojas.
+
+De hecho, si mi ordenador decide dejar de funcionar mientras estoy montando este vídeo, ya tengo preparado el incensario.
 
 ## R08 — Cierre
 
