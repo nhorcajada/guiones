@@ -474,8 +474,12 @@ De hecho, si mi ordenador decide dejar de funcionar mientras estoy montando este
 
 ## R08 — Cierre
 
-¿Te gustaría que Dawn of War IV también nos hiciese lidiar con los límites religiosos del conocimiento al jugar con el Mechanicus? ¿O prefieres que esos conflictos se desarrollen mediante la historia?
+Y ahora tengo curiosidad por saber qué habéis hecho vosotros.
 
-Te leo en los comentarios.
+¿Habéis seguido investigando con Potentia o habéis decidido obedecer las órdenes del Magos Dominus?
+
+Y, sobre todo, ¿creéis que habéis tomado la decisión correcta?
+
+Os leo en los comentarios.
 
 Nos vemos en el próximo episodio de Videojuegos bajo la lupa.
