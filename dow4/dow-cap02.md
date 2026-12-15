@@ -220,9 +220,9 @@ Porque puedes tener todos los soldados que quieras, pero alguien tendrá que fab
 
 Y aquí es donde empieza a tener sentido la mecánica de la Noosfera.
 
-Imagina que estás jugando una partida. Tienes recursos, tienes una fábrica y tienes muchas ganas de sacar algún vehículo con el que darle una alegría a tu enemigo.
+Imagina que estás jugando una escaramuza. Tienes recursos, tienes una armería y tienes muchas ganas de sacar un Desintegrador Skorpius con el que darle una alegría a tu enemigo.
 
-Pero resulta que todavía no tienes el nivel de Noosfera necesario.
+Pero resulta que todavía no has alcanzado el nivel siete de Noosfera.
 
 Toca seguir construyendo.
 
@@ -236,13 +236,15 @@ No estás invirtiendo únicamente en una instalación, sino también en las posi
 
 ### R04-2 — Invertir ahora para destruir después
 
-Pero desarrollar la Noosfera no sirve únicamente para acceder a nuevas tecnologías.
+Pero desarrollar la Noosfera no sirve únicamente para acceder a nuevas unidades.
 
-También puedes conseguir ventajas que afectan a la producción de tus unidades y a su rendimiento en combate.
+También te permite acceder a investigaciones que pueden mejorar tu capacidad militar o reducir determinados costes.
 
-Y aquí aparece una decisión bastante interesante.
+Y aquí hay un detalle interesante. Las investigaciones en sí no consumen recursos, pero necesitas haber desarrollado la infraestructura necesaria para acceder a ellas y esperar a que se completen.
 
-¿Qué haces con los recursos que tienes disponibles? ¿Los utilizas para sacar más tropas ahora mismo o los inviertes en desarrollar una infraestructura que te permita producir un ejército más eficiente después?
+Así que tienes que decidir en qué momento te compensa gastar tus recursos en ampliar la Noosfera en lugar de utilizarlos para fabricar más unidades.
+
+¿Prefieres tener un ejército más grande ahora mismo o invertir en una infraestructura que te permita disponer de mejores opciones más adelante?
 
 Claro que todo esto suena estupendamente hasta que tu enemigo decide que no piensa esperar a que termines de construir.
 
@@ -350,55 +352,89 @@ Y precisamente ahí comienza nuestra aventura en Kronus.
 
 ## R06 — El problema de saber demasiado
 
-### R06-1 — Los límites del conocimiento
+### R06-1 — No deberíamos tocar esto
 
-Cuando investigamos una tecnología en un juego de estrategia, solemos hacernos tres preguntas.
+Hay algo curioso en el comportamiento humano.
 
-¿Qué me da? ¿Cuánto cuesta? ¿Y puedo conseguirlo antes de que el enemigo me destroce la base?
+A veces basta con decirle a alguien que no puede hacer algo para que le entren unas ganas tremendas de hacerlo.
 
-Un tecnosacerdote puede tener que hacerse una cuarta pregunta.
+Si no me crees, haz el experimento con un niño de cinco años.
 
-¿Está permitido utilizar ese conocimiento?
+O con algún ex.
 
-Recuperar tecnología ancestral forma parte de su misión religiosa, pero eso no significa que todo descubrimiento sea bienvenido.
+Y si encima estamos hablando de alguien que ha dedicado su vida a investigar y descubrir nuevas tecnologías, la tentación puede ser todavía mayor.
 
-Existen conocimientos considerados prohibidos. Y a lo largo de la historia del Mechanicus esas restricciones han provocado conflictos entre quienes defienden interpretaciones más ortodoxas y quienes están dispuestos a explorar los límites de lo permitido.
+Pues imagina la situación de los tecnosacerdotes que llegan a Kronus.
 
-Eso no significa que sean incapaces de innovar. Significa que no siempre basta con preguntarse si una tecnología es útil.
+Llevan milenios buscando conocimientos perdidos y se encuentran con una tumba llena de tecnología necrona.
 
-### R06-2 — La expedición a Kronus
+Tecnología que difícilmente podrían reproducir con sus propios medios y de la que seguramente podrían aprender muchísimo.
 
-Imagina encontrar una máquina alienígena capaz de hacer cosas que ni siquiera comprendes.
+Ahora intenta convencerles de que lo mejor que pueden hacer es darse media vuelta y marcharse.
 
-Sabes que estudiarla puede ser problemático, pero también sabes lo que podría aportar semejante descubrimiento.
-
-Es la versión científica del clásico «no deberíamos tocar esto, pero vamos a tocarlo igualmente».
+Es el clásico «no deberíamos tocar esto, pero vamos a tocarlo igualmente».
 
 Por motivos estrictamente religiosos, por supuesto.
 
-Y así regresamos a Kronus.
+### R06-2 — Cuando tu jefe te dice que dejes de investigar
 
-La presentación de la campaña del Adeptus Mechanicus nos sitúa en una expedición liderada por el Magos Dominus Nulpherus-1 hacia una tumba necrona, en busca de conocimiento prohibido.
+Y aquí es donde la campaña de Dawn of War IV nos plantea una situación bastante interesante.
 
-Los Necrones poseen capacidades tecnológicas extraordinarias. Para alguien dedicado a recuperar conocimiento, sus secretos representan una oportunidad difícil de ignorar. Pero también pueden entrar en conflicto con sus propias creencias.
+Tenemos a Potentia-Delta-9, una tecnoarqueóloga, y a Sek-Ix-23, un Mariscal Skitarii.
 
-Y ahí está la contradicción con la que comenzábamos. El Mechanicus necesita recuperar conocimiento para conservar su poder, pero tiene doctrinas que condicionan qué conocimientos considera aceptables.
+Ambos trabajan bajo las órdenes del Magos Dominus Nulpherus-1 y, en principio, tienen un objetivo común.
 
-### R06-3 — Mecánicas, doctrina y campaña
+El problema es que Nulpherus guarda un secreto que Potentia quiere descubrir.
 
-Ahora compara eso con lo que hacemos cuando jugamos.
+Y cuando su superior intenta poner límites a sus investigaciones, Potentia no está precisamente por la labor de dejarlo estar.
 
-La Noosfera nos obliga a prestar atención a nuestra infraestructura para acceder a determinadas capacidades. Nos permite experimentar cómo organizar y aplicar el conocimiento puede traducirse en poder militar.
+Es en ese momento cuando el juego nos obliga a tomar partido.
 
-La historia de la expedición nos plantea otra cuestión: qué ocurre cuando ese conocimiento no solo es útil, sino que también puede estar prohibido.
+Podemos seguir a Sek-Ix-23 y cumplir las órdenes del Magos Dominus, o acompañar a Potentia y continuar investigando por nuestra cuenta.
 
-Son dos problemas diferentes. Las mecánicas que hemos analizado se centran principalmente en el primero.
+Y no estamos eligiendo simplemente entre dos personajes con habilidades diferentes. Estamos decidiendo cómo queremos continuar la campaña.
 
-¿Significa eso que cada vez que queremos investigar una mejora necesitamos que un comité de sacerdotes se reúna para aprobarla?
+De primeras, acompañar a Potentia y descubrir qué está ocultando Nulpherus parece la opción más tentadora.
 
-Por favor, no. Bastantes reuniones tenemos ya fuera de los videojuegos.
+Pero estamos en Warhammer. Y aquí, cuando alguien te dice que hay cosas que es mejor no conocer, existe la posibilidad de que tenga razón.
 
-Lo que me interesa es cómo pueden funcionar juntas las dos cosas. Podemos disfrutar de las decisiones estratégicas que propone la Noosfera mientras la campaña nos muestra por qué la relación del Mechanicus con el conocimiento es mucho más complicada que llenar una barra de investigación.
+Y quizá Potentia debería tenerlo un poquito más presente.
+
+Lo que me gusta de este conflicto es que ambos personajes pertenecen al mismo culto, persiguen inicialmente el mismo objetivo y, aun así, terminan tomando caminos diferentes.
+
+Porque una cosa es dedicar tu existencia a recuperar conocimiento y otra muy distinta aceptar que alguien decida qué conocimientos tienes permitido adquirir.
+
+Y hasta aquí voy a contar.
+
+No quiero que la Inquisición venga a buscarme por hacer spoilers.
+
+### R06-3 — Investigar en el campo de batalla
+
+Curiosamente, cuando estoy jugando, mis preocupaciones son bastante más mundanas.
+
+Imagina que quiero aumentar el tamaño de mis escuadras de Skitarii.
+
+Primero necesito desarrollar mi Noosfera hasta alcanzar el nivel necesario.
+
+Después tengo que investigar la tecnología que me permite ampliar esas escuadras.
+
+La investigación en sí no me cuesta recursos, pero sí tiempo.
+
+Y una vez completada, tengo que decidir en qué escuadras merece la pena invertir mis recursos para aplicar esa mejora.
+
+¿Amplío las unidades que ya tengo o utilizo esos recursos para fabricar otras nuevas?
+
+Ese es el tipo de decisiones que tengo que tomar como jugador.
+
+Por suerte, no tengo que presentar también una solicitud de investigación y esperar a que la apruebe un comité de tecnosacerdotes.
+
+Bastantes reuniones tenemos ya fuera de los videojuegos.
+
+Lo curioso es que, mientras en el campo de batalla estoy preocupado por cómo conseguir y aprovechar esas tecnologías, en la campaña soy yo quien tiene que decidir si merece la pena desobedecer a mis superiores para seguir investigando.
+
+Y ahí es donde el juego consigue acercarnos un poquito más a la mentalidad del Mechanicus.
+
+Pero ¿hasta qué punto lo consigue?
 
 ## R07 — Pensar como el Adeptus Mechanicus
 
