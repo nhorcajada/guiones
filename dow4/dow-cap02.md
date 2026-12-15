@@ -212,39 +212,55 @@ Pues ahí es donde empieza lo interesante.
 
 ## R04 — Construir el sistema que fabrica nuestro ejército
 
-### R04-1 — Infraestructura y requisitos tecnológicos
+### R04-1 — No basta con tener una fábrica
 
-Pensemos en lo que necesita el Imperio para mantener sus guerras.
+Una de las cosas que más me llaman la atención del Mechanicus es que, después de diez mil años, el Imperio sigue dependiendo enormemente de ellos para mantener sus guerras.
 
-Armas, munición, vehículos, instalaciones para reparar naves y maquinaria que no todo el mundo sabe fabricar ni mantener.
+Porque puedes tener todos los soldados que quieras, pero alguien tendrá que fabricar sus armas, proporcionarles munición, reparar sus vehículos y construir las naves que los llevan de un planeta a otro.
 
-El poder del Mechanicus no consiste únicamente en tener máquinas extraordinarias. Consiste también en disponer de los medios y conocimientos necesarios para fabricarlas.
+Y aquí es donde empieza a tener sentido la mecánica de la Noosfera.
 
-Y aquí es donde la Noosfera empieza a resultar especialmente interesante.
+Imagina que estás jugando una partida. Tienes recursos, tienes una fábrica y tienes muchas ganas de sacar algún vehículo con el que darle una alegría a tu enemigo.
 
-Su nivel permite acceder a determinadas investigaciones, mejoras y unidades. Además, desarrollar la Noosfera permite reducir el coste de producción de unidades.
+Pero resulta que todavía no tienes el nivel de Noosfera necesario.
 
-Imagina que tenemos recursos de sobra, contamos con la instalación correspondiente y tenemos unas ganas tremendas de construir algo que haga explotar al enemigo.
+Toca seguir construyendo.
 
-Pero nos falta alcanzar el nivel de Noosfera requerido.
+Vamos, que ni en el año cuarenta mil nos libramos de las dependencias.
 
-Incluso en el cuadragésimo primer milenio seguimos teniendo problemas con las dependencias.
+Y esto cambia un poco la forma en la que planteas el desarrollo de tu base.
 
-No basta con levantar una fábrica y olvidarnos de todo lo demás. Para acceder a ciertas tecnologías, también necesitamos desarrollar la red que sostiene nuestra base.
+Porque construir un edificio que aparentemente no necesitas en ese momento puede ayudarte a conseguir algo que sí necesitas.
 
-### R04-2 — El ciclo industrial y su identidad jugable
+No estás invirtiendo únicamente en una instalación, sino también en las posibilidades que te abre dentro de tu infraestructura.
 
-Eso no significa que la Noosfera fabrique unidades por arte de magia. Seguimos necesitando recursos, instalaciones especializadas y decidir qué queremos producir. Esto sigue siendo un juego de estrategia, no un simulador de planificación industrial.
+### R04-2 — Invertir ahora para destruir después
 
-Pero fíjate en cómo encajan las piezas: desarrollamos nuestra infraestructura, accedemos a nuevas tecnologías y podemos producir unidades con mayor eficiencia. Dentro del área de influencia de la Noosfera, nuestras tropas también reciben ventajas de combate. Con ese ejército podemos proteger la red y extenderla hacia nuevas posiciones.
+Pero desarrollar la Noosfera no sirve únicamente para acceder a nuevas tecnologías.
 
-Este ciclo no es exclusivo del Mechanicus. Lo encontramos, de una forma u otra, en muchos juegos de estrategia.
+También puedes conseguir ventajas que afectan a la producción de tus unidades y a su rendimiento en combate.
 
-Lo interesante aquí es que la Noosfera le da una forma propia y conecta la progresión de nuestra base con el papel que desempeña esta facción dentro del universo de Warhammer.
+Y aquí aparece una decisión bastante interesante.
 
-No hace falta que el juego nos recuerde cada dos minutos que estamos al mando de una potencia industrial. Podemos apreciarlo en las decisiones que tomamos para desarrollar nuestro ejército.
+¿Qué haces con los recursos que tienes disponibles? ¿Los utilizas para sacar más tropas ahora mismo o los inviertes en desarrollar una infraestructura que te permita producir un ejército más eficiente después?
 
-Hasta aquí todo parece razonablemente lógico. Pero recordemos con quién estamos tratando.
+Claro que todo esto suena estupendamente hasta que tu enemigo decide que no piensa esperar a que termines de construir.
+
+Porque mientras tú estás desarrollando tu maravilloso complejo industrial, el otro puede estar preparando un ejército para desmontártelo.
+
+Y tienes que encontrar un equilibrio entre ambas cosas.
+
+Desarrollar tu infraestructura, fabricar unidades, proteger lo que has construido y extender tu red cuando tengas la oportunidad.
+
+Y precisamente eso es lo que me gusta de esta mecánica.
+
+Cuando juegas con el Adeptus Mechanicus, empiezas a ver tu base como algo más que un sitio donde fabricar soldados y vehículos. Es la infraestructura que te permite mantener tu capacidad militar.
+
+Y cuanto más desarrollada esté, mayores serán tus posibilidades.
+
+Hasta aquí todo parece razonablemente lógico.
+
+Pero recordemos con quién estamos tratando.
 
 Estos son los tipos que, cuando una máquina empieza a dar problemas, pueden ponerse a cantarle.
 
