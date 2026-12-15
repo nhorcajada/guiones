@@ -266,31 +266,87 @@ Estos son los tipos que, cuando una máquina empieza a dar problemas, pueden pon
 
 ## R05 — Reparar una máquina también es un acto religioso
 
+### R05-1 — El servicio técnico del Mechanicus
+
 Imagina que tu impresora ha dejado de funcionar y llamas al servicio técnico.
 
 Esperas que llegue un ingeniero con sus herramientas.
 
 Y aparecen cuatro tecnosacerdotes, un incensario, un libro de cánticos y alguien tocando un órgano.
 
-Se ponen a cantar. La impresora expulsa una hoja. Milagro del Omnissiah.
+Se ponen a cantar.
+
+La impresora expulsa una hoja.
+
+¡Milagro del Omnissiah!
 
 Y acto seguido vuelve a atascarse.
 
 Aunque, teniendo en cuenta cómo funcionan algunas impresoras, tampoco descartaría probar con el incienso.
 
-Bromas aparte, un tecnosacerdote puede diagnosticar una avería, sustituir componentes y comprobar que la máquina vuelve a funcionar, igual que haría un ingeniero. La diferencia es que puede acompañar ese trabajo con rituales para honrar o apaciguar al espíritu de la máquina.
+### R05-2 — Una forma diferente de entender la tecnología
 
-Para el Mechanicus, la técnica y la religión no tienen por qué estar separadas.
+Lo curioso es que, después de todo ese numerito, un tecnosacerdote podría perfectamente coger un destornillador, abrir la impresora, localizar la avería y sustituir el componente defectuoso.
 
-Veneran al Dios Máquina y consideran sagrado el conocimiento. El Omnissiah, al que la ortodoxia imperial identifica con el Emperador, ocupa un lugar fundamental dentro de sus creencias.
+Vamos, lo que esperaríamos de cualquier servicio técnico.
 
-También atribuyen a las máquinas aquello que denominan espíritus máquina. Por eso, una operación de mantenimiento puede estar acompañada de oraciones, cánticos y rituales de consagración.
+Solo que también podría estar rezando mientras lo hace.
 
-Pero no confundamos la caricatura con la realidad del lore. No estamos hablando de gente incapaz de utilizar una llave inglesa sin consultar primero un libro de oraciones.
+Y para él ambas cosas tienen perfectamente sentido.
 
-El Mechanicus posee conocimientos científicos y tecnológicos extraordinarios. Lo peculiar es que esos conocimientos y las creencias de quienes los utilizan pueden formar parte de una misma actividad.
+Nosotros podemos tener un procedimiento de mantenimiento que nos indique qué comprobaciones debemos realizar antes de poner una máquina en funcionamiento.
 
-Y si el conocimiento es algo sagrado, investigar una nueva tecnología puede ser una cuestión bastante más complicada de lo que parece.
+Un tecnosacerdote puede tener un procedimiento parecido, pero acompañado de una serie de rituales religiosos.
+
+Y después de haber visto lo que ocurrió en Marte, donde mantener determinadas máquinas en funcionamiento podía ser cuestión de vida o muerte, tampoco resulta tan extraño que acabaran desarrollando semejante devoción por ellas.
+
+### R05-3 — Una oración antes de entrar en combate
+
+Y Dawn of War IV juega bastante con esta peculiaridad.
+
+Por ejemplo, los datartífices cibernéticos pueden reparar nuestros vehículos y estructuras.
+
+Hasta aquí, nada que no hayamos visto en otros juegos de estrategia.
+
+Pero también podemos investigar los Espíritus autosabios, una tecnología que mejora la capacidad de nuestros vehículos para recuperarse fuera de combate.
+
+Y la cosa no acaba ahí.
+
+Tenemos estratagemas como el Salmo de la Mortaja, que reduce el daño que reciben nuestras unidades dentro de una zona.
+
+O la Letanía del Electromante, que, además de proteger a nuestras tropas, hace daño a los enemigos que se acercan a ellas.
+
+Vamos, que hasta tenemos oraciones ofensivas.
+
+Evidentemente, el juego no nos pide que recitemos una oración cada vez que queremos reparar un vehículo.
+
+Y menos mal, porque bastante tenemos ya con gestionar la Noosfera.
+
+Pero me gusta cómo han integrado ese vocabulario religioso en las habilidades que utilizamos durante una partida.
+
+Es una forma de mantener presente esa mentalidad del Mechanicus incluso cuando estamos tomando decisiones puramente militares.
+
+### R05-4 — ¿Y si no tenemos el manual?
+
+Pero ahora imagina que llega al taller una máquina que ninguno de los tecnosacerdotes había visto antes.
+
+No tienen los planos, no tienen un manual y ni siquiera saben muy bien para qué sirve.
+
+A mí, como informático, me picaría bastante la curiosidad.
+
+Empezaría a investigar qué hace, cómo funciona y, sobre todo, qué podría hacer yo con ella.
+
+Y probablemente un tecnosacerdote también tendría esa curiosidad.
+
+El pequeño inconveniente es que, dependiendo de dónde haya salido esa máquina, desmontarla para averiguar cómo funciona podría considerarse una herejía o tener consecuencias cuanto menos cuestionables.
+
+Como, por ejemplo, entrar en una tumba buscando tecnología y encontrarte con todo un ejército de necrones despertando.
+
+¿Verdad, Potentia?
+
+Reconozcamos que hay formas menos problemáticas de empezar un proyecto de investigación.
+
+Y precisamente ahí comienza nuestra aventura en Kronus.
 
 ## R06 — El problema de saber demasiado
 
