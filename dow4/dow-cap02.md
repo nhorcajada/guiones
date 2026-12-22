@@ -1,5 +1,7 @@
 ## R01 — Una expedición aparentemente contradictoria
 
+### R01-1 — Una expedición y una contradicción
+
 En Dawn of War IV, el Adeptus Mechanicus emprende una expedición hacia una tumba necrona en Kronus en busca de conocimiento prohibido.
 
 Y, conociendo el historial de Warhammer 40.000, ¿qué podría salir mal?
@@ -15,6 +17,8 @@ Y todo esto tiene una explicación. Para el Mechanicus, la tecnología no es sim
 Veneran al Dios Máquina e identifican al Omnissiah con el Emperador. El mismo Emperador que insistía en que no era un dios.
 
 Como ves, la coherencia doctrinal no es su punto fuerte.
+
+### R01-2 — La pregunta del vídeo
 
 Pero ¿cómo llegaron a semejante situación? Y, sobre todo, ¿cómo te llevas todo esto a un juego de estrategia?
 
@@ -180,6 +184,8 @@ Pero quédate con esa imagen: un mundo físico sobre el que existe toda una red 
 
 ### R03-3 — Una base que funciona como un sistema
 
+#### R03-3a — Construir una red
+
 Y aquí es donde Dawn of War IV hace algo que, como informático, me resulta especialmente interesante.
 
 Cuando trabajas diseñando infraestructuras tecnológicas, a veces tienes la sensación de estar jugando con piezas de LEGO.
@@ -193,6 +199,8 @@ Y algo parecido ocurre cuando construyes una base con el Adeptus Mechanicus.
 No se trata simplemente de levantar edificios. También tienes que pensar en cómo vas a conectarlos entre sí para desarrollar tu Noosfera.
 
 Cuantas más estructuras incorporas a la red, mayor es su nivel y más posibilidades tienes a tu disposición.
+
+#### R03-3b — Extender y proteger la red
 
 Pero lo interesante es que esta red no se limita a tu base ni sirve únicamente para desbloquear tecnologías.
 
@@ -236,6 +244,8 @@ No estás invirtiendo únicamente en una instalación, sino también en las posi
 
 ### R04-2 — Invertir ahora para destruir después
 
+#### R04-2a — Investigar o producir
+
 Pero desarrollar la Noosfera no sirve únicamente para acceder a nuevas unidades.
 
 También te permite acceder a investigaciones que pueden mejorar tu capacidad militar o reducir determinados costes.
@@ -245,6 +255,8 @@ Y aquí hay un detalle interesante. Las investigaciones en sí no consumen recur
 Así que tienes que decidir en qué momento te compensa gastar tus recursos en ampliar la Noosfera en lugar de utilizarlos para fabricar más unidades.
 
 ¿Prefieres tener un ejército más grande ahora mismo o invertir en una infraestructura que te permita disponer de mejores opciones más adelante?
+
+#### R04-2b — El enemigo no espera
 
 Claro que todo esto suena estupendamente hasta que tu enemigo decide que no piensa esperar a que termines de construir.
 
@@ -378,6 +390,8 @@ Por motivos estrictamente religiosos, por supuesto.
 
 ### R06-2 — Cuando tu jefe te dice que dejes de investigar
 
+#### R06-2a — La elección de comandante
+
 Y aquí es donde la campaña de Dawn of War IV nos plantea una situación bastante interesante.
 
 Tenemos a Potentia-Delta-9, una tecnoarqueóloga, y a Sek-Ix-23, un Mariscal Skitarii.
@@ -393,6 +407,8 @@ Es en ese momento cuando el juego nos obliga a tomar partido.
 Podemos seguir a Sek-Ix-23 y cumplir las órdenes del Magos Dominus, o acompañar a Potentia y continuar investigando por nuestra cuenta.
 
 Y no estamos eligiendo simplemente entre dos personajes con habilidades diferentes. Estamos decidiendo cómo queremos continuar la campaña.
+
+#### R06-2b — Los límites del conocimiento
 
 De primeras, acompañar a Potentia y descubrir qué está ocultando Nulpherus parece la opción más tentadora.
 
@@ -438,6 +454,8 @@ Pero ¿hasta qué punto lo consigue?
 
 ## R07 — Pensar como el Adeptus Mechanicus
 
+### R07-1 — Pensar como el Mechanicus al jugar
+
 Volvamos a la pregunta del principio.
 
 ¿Dawn of War IV consigue que pensemos como el Adeptus Mechanicus?
@@ -453,6 +471,8 @@ Y mientras estás haciendo todo eso, probablemente no te pares a pensar que est�
 Simplemente estás jugando.
 
 Y eso es precisamente lo que me gusta.
+
+### R07-2 — Creencias, decisiones y conclusión
 
 Ahora bien, tampoco nos engañemos.
 
